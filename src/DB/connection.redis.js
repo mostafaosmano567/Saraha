@@ -9,7 +9,7 @@ export const redis_client = createClient({
 
 export async function connectionRedis(){
     try{
-        await redis_client.connect('mongodb://localhost:27017/saraha',{serverSelectionTimeoutMS:5000})
+        await redis_client.connect()
         console.log("redis is connected")
     }catch(error){
         console.log("redis failed")
